@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vodiy Taomlari Navoiy</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#000,#1c1c1c,#2b2b2b);
+color:white;
+text-align:center;
+}
+
+header{
+background:#111;
+padding:20px;
+font-size:24px;
+font-weight:bold;
+letter-spacing:1px;
+}
+
+.container{
+padding:15px;
+}
+
+.card{
+background:#1a1a1a;
+margin:15px 0;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 15px rgba(0,0,0,0.7);
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.03);
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h2{
+margin:10px;
+}
+
+.food{
+background:#1b1b1b;
+margin:12px 0;
+border-radius:12px;
+overflow:hidden;
+}
+
+.food img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+.food p{
+font-size:18px;
+margin:10px;
+}
+
+button{
+background:#ff7a00;
+border:none;
+padding:12px 20px;
+color:white;
+border-radius:10px;
+margin:15px;
+font-size:16px;
+}
+
+.hidden{
+display:none;
+}
+
+.contact{
+margin-top:20px;
+color:#ffb347;
+font-size:18px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>🍽 Vodiy Taomlari Navoiy</header>
+
+<div class="container">
+
+<!-- ASOSIY MENU -->
+<div id="menu">
+
+<div class="card" onclick="openPage('milliy')">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<h2>Milliy taomlar</h2>
+</div>
+
+<div class="card" onclick="openPage('fastfood')">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<h2>Fast Food</h2>
+</div>
+
+<div class="card" onclick="openPage('drink')">
+<img src="https://images.unsplash.com/photo-1581006852262-e4307cf6283a">
+<h2>Ichimliklar</h2>
+</div>
+
+</div>
+
+<!-- MILLIY TAOMLAR -->
+<div id="milliy" class="hidden">
+
+<button onclick="back()">⬅ Orqaga</button>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1625943555419-56a2cb596640">
+<p>Somsa — 12 000 so'm</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+<p>Shashlik — 14 000 so'm</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec">
+<p>Saryog' tovuq — 80 000 so'm</p>
+</div>
+
+</div>
+
+<!-- FAST FOOD -->
+<div id="fastfood" class="hidden">
+
+<button onclick="back()">⬅ Orqaga</button>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1610614819513-58e34989848b">
+<p>Lavash — 40 000 so'm</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<p>Hotdog — 12 000 so'm</p>
+</div>
+
+</div>
+
+<!-- ICHIMLIKLAR -->
+<div id="drink" class="hidden">
+
+<button onclick="back()">⬅ Orqaga</button>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97">
+<p>Cola — 15 000 so'm</p>
+</div>
+
+<div class="food">
+<img src="https://images.unsplash.com/photo-1581636625402-29b2a704ef13">
+<p>Fanta — 15 000 so'm</p>
+</div>
+
+</div>
+
+<div class="contact">
+📞 Bog'lanish: +998200000359
+</div>
+
+</div>
+
+<script>
+function openPage(id){
+document.getElementById("menu").style.display="none";
+document.getElementById(id).style.display="block";
+}
+
+function back(){
+document.getElementById("menu").style.display="block";
+document.getElementById("milliy").style.display="none";
+document.getElementById("fastfood").style.display="none";
+document.getElementById("drink").style.display="none";
+}
+</script>
+
+</body>
+</html>
